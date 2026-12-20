@@ -252,7 +252,7 @@ Use these entry points to find **create client**, **redirect URI**, and **endpoi
 
 | Service | Official documentation |
 |---------|-------------------------|
-| **Keycloak** | [Server Administration Guide — OIDC clients](https://www.keycloak.org/docs/latest/server_admin/#oidc-clients) · [Securing applications — OIDC](https://www.keycloak.org/docs/latest/securing_apps/#_oidc) |
+| **Keycloak** | [Server Administration Guide — OIDC clients](https://www.keycloak.org/docs/latest/server_admin/#oidc-clients) · [Securing applications — OIDC](https://www.keycloak.org/securing-apps/overview) |
 | **Okta** | [OAuth 2.0 and OpenID Connect overview](https://developer.okta.com/docs/concepts/oauth-openid/) · [Implement authorization code flow](https://developer.okta.com/docs/guides/implement-grant-type/authcode/main/) |
 | **Auth0** | [Applications in Auth0](https://auth0.com/docs/get-started/applications) · [Register regular web applications](https://auth0.com/docs/get-started/applications/application-settings#register-regular-web-applications) |
 | **Amazon Cognito** | [User pool app integration](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-integration.html) · [OAuth 2.0 and OIDC](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-oauth-idp.html) |
